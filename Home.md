@@ -4,7 +4,10 @@ Dygnet dedikeras till [Lexo (Alexander) Toradze](https://www.facebook.com/p/Alex
 
 *[ComposersUnionGeorgien](https://github.com/barionleg/Composunarc/wiki): [webbsidan](https://www.composersunion.ge/?lang=eng) finns tillgängligt på nättet! då värför [webbarchivet](https://web.archive.org) eller liknande typ $₽♾ [PERMA](https://perma.cc/MF7F-FDB3)? för att då kan man se jämnt oavsett vem gripper Georgien vid dygnet eller är det frei!  
 
-ვისაც გახსოვთ ესერო $♾ სადღეისოდ სროტიფუჩი ანუ SPOTiFY.CიM
+ვისაც გახსოვთ ესერო [$₽♾ ](https://open.spotify.com) სადღეისოდ [სროტიფუჩი](https://open.spotify.com) ანუ [SPOTiFY.CიM](https://www.spotify.com/fr/free/) 
+
+Д'вÅРДАвеЛиДЗЭ e 3d I Lёv 🍃 A drAв (draw) 
+
 
 BULGARIEN, MONTE-CARLO och all Länder de passat med bilen i 1967. Och det liten kid såg westerworld med eget ögor och planerade och fly sedan! Och det samma planerat jag; men med vänner! Tyvärr idag fick jag att veta att han pass till andra velt! Good Luck Lexo, kanske vi ses på Ross 128b, eller någon annanstans! Gutes fart! Och vie jag beräknad hier, 10 ljus ååret kan vara vanliga 10 år! 
 
