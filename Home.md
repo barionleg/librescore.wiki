@@ -2,7 +2,9 @@
 
 Dygnet dedikeras till [Lexo (Alexander) Toradze](https://www.facebook.com/p/Alexander-Toradze-100028611113418/), vår familemedlem från [ComposersUnionGeorgien*](https://web.archive.org/web/20250907220631/https://www.composersunion.ge/?lang=eng) och jag drömt att trffa honom, pga mitt PAPpA berättar so mycket om deras vojage till 
 
-*ComposersUnionGeorgien webbsidan finns tillgängligt på nättet! då värför webbarchivet? för att då kan man se jämnt oavsett vem gripper Georgien vid dygnet eller är det frei!  
+*[ComposersUnionGeorgien](https://github.com/barionleg/Composunarc/wiki): [webbsidan](https://www.composersunion.ge/?lang=eng) finns tillgängligt på nättet! då värför [webbarchivet](https://web.archive.org) eller liknande typ $₽♾ [PERMA](https://perma.cc/MF7F-FDB3)? för att då kan man se jämnt oavsett vem gripper Georgien vid dygnet eller är det frei!  
+
+ვისაც გახსოვთ ესერო $♾ სადღეისოდ სროტიფუჩი ანუ SPOTiFY.CიM
 
 BULGARIEN, MONTE-CARLO och all Länder de passat med bilen i 1967. Och det liten kid såg westerworld med eget ögor och planerade och fly sedan! Och det samma planerat jag; men med vänner! Tyvärr idag fick jag att veta att han pass till andra velt! Good Luck Lexo, kanske vi ses på Ross 128b, eller någon annanstans! Gutes fart! Och vie jag beräknad hier, 10 ljus ååret kan vara vanliga 10 år! 
 
@@ -31,4 +33,12 @@ https://librescore.github.io/
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/91b6d84d-9130-46ca-a4b7-d06e4a088c19" />
 
 
+
+
+
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/f5033c41-2c8c-46f3-b3da-2318c1566ab5" />
+
+
+
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/9a27b2ed-3b67-497c-ae99-a5e636e6f1fa" />
 
