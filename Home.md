@@ -1,5 +1,8 @@
 [Welcome to the librescore wiki!](https://github.com/barionleg/librescore/wiki/Home/)
 
+<img width="250" height="334" alt="image" src="https://github.com/user-attachments/assets/78a6e140-a204-4add-9bba-b843a0f7f2e8" />
+
+
 Dygnet 20251219 dedikeras till [Lexo (Alexander) Toradze](https://www.facebook.com/p/Alexander-Toradze-100028611113418/), https://en.wikipedia.org/wiki/Alexander_Toradze vår familemedlem från [ComposersUnionGeorgien*](https://web.archive.org/web/20250907220631/https://www.composersunion.ge/?lang=eng) och jag drömt att trffa honom, pga mitt PAPpA berättar so mycket om deras vojage till 
 
 *[ComposersUnionGeorgien](https://github.com/barionleg/Composunarc/wiki): [webbsidan](https://www.composersunion.ge/?lang=eng) finns tillgängligt på nättet! då värför [webbarchivet](https://web.archive.org) eller liknande typ $₽♾ [PERMA](https://perma.cc/MF7F-FDB3)? för att då kan man se jämnt oavsett vem gripper Georgien vid dygnet eller är det frei!  
