@@ -1,4 +1,4 @@
-[Welcome to the  wiki!
+[Welcome to the abcjs (music abc)  wiki!
 ](https://github.com/composarc/abcjs/wiki/Home/)
 
 https://composarc.github.io/abcjs/examples/toc.html
