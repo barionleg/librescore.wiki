@@ -1,6 +1,9 @@
 [Welcome to the abcjs (music abc)  wiki!
 ](https://github.com/composarc/abcjs/wiki/Home/)
 
+
+https://cdn.jsdelivr.net/gh/paulrosen/abcjs@main/examples/toc.html
+
 https://composarc.github.io/abcjs/examples/toc.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0c5e5de0-41aa-4bbd-bd39-ef95c3f55a80" />
